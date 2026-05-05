@@ -1,0 +1,5 @@
+.env
+gl-migrate
+gl-migrate.exe
+backups
+*.exe

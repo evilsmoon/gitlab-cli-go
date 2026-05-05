@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(go env *)",
+      "Bash(grep -r \"MouseMsg\\\\|MouseClick\\\\|MouseRelease\\\\|InBounds\" \"$\\(go env GOPATH\\)/pkg/mod/github.com/lrstanley/bubblezone@v1.0.0\")",
+      "Bash(grep -r \"type MouseMsg\\\\|MouseMsg struct\\\\|MouseAction\\\\|MouseButton\" \"$\\(go env GOPATH\\)/pkg/mod/github.com/charmbracelet/bubbletea@v1.3.4\")",
+      "Bash(grep -rn \"^type Mouse\" \"$\\(go env GOPATH\\)/pkg/mod/github.com/charmbracelet/bubbletea@v1.3.4\")",
+      "Bash(grep -A 15 \"^type MouseEvent struct\" \"$\\(go env GOPATH\\)/pkg/mod/github.com/charmbracelet/bubbletea@v1.3.4/mouse.go\")",
+      "Bash(grep -n \"NewPrefix\\\\|func.*prefix\" \"$\\(go env GOPATH\\)/pkg/mod/github.com/lrstanley/bubblezone@v1.0.0/manager.go\")",
+      "Bash(grep -n \"^func NewPrefix\\\\|^func Mark\\\\|^func Scan\\\\|^func Get\\\\|^func NewGlobal\\\\|^func Close\" \"$\\(go env GOPATH\\)/pkg/mod/github.com/lrstanley/bubblezone@v1.0.0/manager_global.go\")",
+      "Bash(xargs grep *)",
+      "Bash(go list *)",
+      "Bash(cat \"$\\(go env GOPATH\\)/pkg/mod/github.com/charmbracelet/x/cellbuf@v0.0.13/go.mod\")",
+      "Bash(cat \"$\\(go env GOPATH\\)/pkg/mod/github.com/charmbracelet/lipgloss@v1.1.0/go.mod\")",
+      "Bash(cat \"$\\(go env GOPATH\\)/pkg/mod/github.com/lrstanley/bubblezone@v1.0.0/go.mod\")"
+    ]
+  }
+}
